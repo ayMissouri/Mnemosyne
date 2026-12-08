@@ -18,8 +18,13 @@ It has two modes, set by a `developer` flag:
 /mnemosyne [What you want to learn] level [beginner|intermediate|advanced]
 /mnemosyne developer [on|off]
 /mnemosyne debugging
+/mnemosyne delete
 ```
-Running the first command starts with a short interview asking what you already know, how you learn best etc... Passing `level` skips the calibration quiz and starts you at that level.
+Running the first command starts with a short interview asking what you already know, how you learn best etc... 
+
+Passing `level` skips the calibration quiz and starts you at that level. 
+
+`delete` removes your workspace (after asking you to confirm) so you can start over.
 
 ## Install
 

@@ -20,6 +20,15 @@ When a learner with the flag off starts asking to read or write code themselves,
 
 `level beginner`, `level intermediate` or `level advanced` in the `/mnemosyne` argument sets the starting level and skips the interview's diagnostic. See [INTERVIEW.md](./INTERVIEW.md#skipping-the-diagnostic).
 
+## Deleting the workspace
+
+`/mnemosyne delete` deletes the [workspace](#workspace) and does nothing else that session.
+
+1. Resolve the workspace path. When none exists, say so and stop.
+2. Show the path and what goes with it (mission, profile, learning records, recall schedule, lessons), say it cannot be undone, and ask the learner to confirm. Anything but a clear yes cancels.
+3. On yes: for a `./.mnemosyne/` workspace, delete that folder and its line in `.git/info/exclude`. For a workspace that is the directory itself, delete only the files and folders this skill creates; leave anything else in place and name it.
+4. Report what was deleted. The next `/mnemosyne` starts with the interview.
+
 ## Each session
 
 1. **Load the workspace.** Read `MISSION.md`, `PROFILE.md`, `RECALL.md`, `NOTES.md` and every learning record; list `./lessons/`, `./reference/` and `./assets/`. Done when you can state the developer flag, the mission, what the records say the learner knows and which recall rows are due, or can name the file that is missing.
