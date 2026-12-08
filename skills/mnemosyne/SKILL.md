@@ -35,11 +35,11 @@ When a learner with the flag off starts asking to read or write code themselves,
 
 Steps 1 to 3 of [each session](#each-session) run as usual, then these take the place of steps 4 to 7:
 
-1. **Specify.** The learner says precisely what the change does and how they will know it works. Ask until it is testable. When it will not fit the profile's session length, carve one slice that will, and list the rest in `NOTES.md` as the next sessions' builds. Done when you both agree on the slice and its done-check.
+1. **Specify.** Run [grill](../grill/SKILL.md): the learner says precisely what the change does and how they will know it works, and the spec goes in the workspace's `./specs/`. Its gaps feed step 3. When it will not fit the profile's session length, carve one slice that will, and list the rest in `NOTES.md` as the next sessions' builds. Done when you both agree on the slice and its done-check.
 2. **Read.** The learner traces the code the change touches and says what it does; check their account against the code. Done when you can name what the change needs that no learning record covers.
 3. **Teach the gap.** Gather and author one short [lesson](#lessons) on the most load-bearing thing missing, as steps 5 and 6 say. Teach only what this change needs; anything else goes in `NOTES.md`. When nothing is missing, skip the lesson and say so.
-4. **Build.** Run it as a [repo task](./PRACTICE.md#repo-task): the learner drives, writes the test that proves it, and revises through your review, on the hint ladder.
-5. **Land.** Done when the done-check passes, the learner explains every line of their diff in their own words, and they commit it themselves. Ship what you can explain: a line they cannot explain goes back to step 4.
+4. **Build.** Run it as a [repo task](./PRACTICE.md#repo-task), cycle by cycle with [tdd](../tdd/SKILL.md): the learner drives and writes every test, on the hint ladder.
+5. **Land.** Run [review](../review/SKILL.md) until it is done: the done-check passes, no **must** is left, and the learner explains every line of their diff in their own words. Then they commit it themselves. Ship what you can explain: a line they cannot explain goes back to step 4.
 
 Then step 8 records as usual, with the change itself as evidence.
 
@@ -68,6 +68,7 @@ The workspace must outlive the session. Where your filesystem is a sandbox the l
 - `./learning-records/NNNN-<dash-case-name>.md`: what the learner knows, on evidence. Like architectural decision records: decision-grade insights that steer future sessions. Format: [LEARNING-RECORD-FORMAT.md](./LEARNING-RECORD-FORMAT.md).
 - `./lessons/NNNN-<dash-case-name>.html`: the lessons, the primary unit of teaching.
 - `./exercises/NNNN-<dash-case-name>/`: coding exercises, numbered to match their lesson.
+- `./specs/NNNN-<dash-case-name>.md`: specs for changes built with `/mnemosyne build`.
 - `./reference/*.html`: reference documents.
 - `./assets/*`: components shared across lessons.
 
