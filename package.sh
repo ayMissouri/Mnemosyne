@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Build mnemosyne.skill, the package to upload to the Claude app.
+# Build mnemosyne.plugin, the package to upload to the Claude app.
 set -euo pipefail
 
 cd "$(dirname "$0")"
-rm -f mnemosyne.skill
-python3 -m zipfile -c mnemosyne.skill mnemosyne/
-echo "Built mnemosyne.skill"
+rm -f mnemosyne.plugin
+python3 -m zipfile -c mnemosyne.plugin .claude-plugin skills
+echo "Built mnemosyne.plugin"

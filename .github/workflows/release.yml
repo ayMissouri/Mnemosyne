@@ -28,7 +28,7 @@ jobs:
             exit 1
           fi
 
-      - name: Build mnemosyne.skill
+      - name: Build mnemosyne.plugin
         run: bash package.sh
 
       - name: Create the release
@@ -38,4 +38,4 @@ jobs:
         run: |
           prev=$(git describe --tags --abbrev=0 2>/dev/null || true)
           git log --no-merges --pretty='- %s (%h)' ${prev:+$prev..}HEAD > notes.md
-          gh release create "$VERSION" mnemosyne.skill --target "$(git rev-parse HEAD)" --title "$VERSION" --notes-file notes.md --draft
+          gh release create "$VERSION" mnemosyne.plugin --target "$(git rev-parse HEAD)" --title "$VERSION" --notes-file notes.md --draft

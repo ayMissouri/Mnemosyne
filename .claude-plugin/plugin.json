@@ -1,0 +1,6 @@
+{
+  "name": "mnemosyne",
+  "description": "A mentor that teaches over many sessions: you write the code, it navigates, and it brings back what you learned before you forget it.",
+  "author": { "name": "ayMissouri" },
+  "repository": "https://github.com/ayMissouri/Mnemosyne"
+}

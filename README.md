@@ -25,24 +25,43 @@ Running the first command starts with a short interview asking what you already 
 Copy this message into Claude Code or the Claude app:
 
 ```text
-Install the Mnemosyne skill from https://github.com/ayMissouri/Mnemosyne by following the Install section of its README.
+Install the Mnemosyne plugin from https://github.com/ayMissouri/Mnemosyne by following the "Steps for Claude" in the Install section of its README.
 ```
 
-Claude follows the steps below but you can also follow them yourself.
+Or install it yourself with the steps under "Do it yourself".
 
-### Claude Code (CLI or desktop)
+### Steps for Claude
 
-1. Clone `https://github.com/ayMissouri/Mnemosyne` into a temp directory.
-2. Copy the `mnemosyne/` folder inside to `~/.claude/skills/mnemosyne/` (on Windows, `%USERPROFILE%\.claude\skills\mnemosyne\`). If that folder already exists, replace its contents as this would be an update.
-3. Delete the temp repo clone from step 1.
-4. Check that `~/.claude/skills/mnemosyne/SKILL.md` exists, then tell the learner to type `/mnemosyne`. If the command does not appear, run `/reload-skills`.
+**In Claude Code (CLI or desktop)**, run these in a shell:
 
-### Claude app (claude.ai, desktop or mobile)
+```
+claude plugin marketplace add ayMissouri/Mnemosyne
+claude plugin install mnemosyne@mnemosyne
+```
 
-Claude cannot add a skill to your account from a chat, so you upload it once:
+If the marketplace is already added, run `claude plugin marketplace update mnemosyne` first so the user gets the latest version. Then tell the user to run `/reload-plugins` and type `/mnemosyne`.
 
-1. Download [mnemosyne.skill](https://github.com/ayMissouri/Mnemosyne/releases/latest/download/mnemosyne.skill).
-2. In Claude, open **Customize > Skills**, choose **+ > Create skill > Upload a skill**, and upload the file.
-3. Type `/mnemosyne` in a new chat.
+**In the Claude app (claude.ai, desktop or mobile)**, you cannot add a plugin to the account yourself, but you can hand the user a plugin card with a Save button:
 
-To update, delete the old skill and upload the new release.
+1. Download https://github.com/ayMissouri/Mnemosyne/releases/latest/download/mnemosyne.plugin into your outputs folder, keeping the name `mnemosyne.plugin`.
+2. Present that file to the user. The app shows it as a plugin card. Tell them to press **Save**, then type `/mnemosyne` in a new chat.
+3. If you cannot download or present files, give the user the link from step 1 and the steps under "Do it yourself".
+
+### Do it yourself
+
+**Claude app:** download [mnemosyne.plugin](https://github.com/ayMissouri/Mnemosyne/releases/latest/download/mnemosyne.plugin), open **Customize > Plugins**, choose **Add > Upload plugin**, and upload the file. Then type `/mnemosyne` in a new chat. A plugin saved to your account also syncs to Claude Code.
+
+**Claude Code:**
+
+```
+/plugin install mnemosyne --marketplace ayMissouri/Mnemosyne
+```
+
+On versions before 2.1.275, add the marketplace first:
+
+```
+/plugin marketplace add ayMissouri/Mnemosyne
+/plugin install mnemosyne@mnemosyne
+```
+
+To update, run `/plugin marketplace update mnemosyne`, or turn on auto-update for it under `/plugin` > Marketplaces.
