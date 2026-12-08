@@ -73,7 +73,7 @@ Open by saying there are no wrong answers here: these set the starting point.
 
 - **How do you use AI when you code today?** Rarely / for explanations and debugging / it drafts, I read and edit every line / it writes most of it, I check that it runs.
 - **When AI code works but you can't fully explain it, what usually happens?** I dig until I understand it / I skim it and move on / I ship it / it depends on the deadline.
-- **People**: a senior reviews my code regularly / sometimes / never; and whether they would join a community for this topic.
+- **Code review**: a senior reviews my code regularly / sometimes / never.
 - **Feedback tone** they want from you: blunt / balanced / gentle.
 
 ## Closing
@@ -82,7 +82,6 @@ Write up what the interview established:
 
 - `MISSION.md` and `PROFILE.md`.
 - A learning record for the prior knowledge they disclosed: the depth they claimed, and the level the diagnostic showed (or `level` flag, untested).
-- Their choice on communities, in `RESOURCES.md`.
 
 Then read back a summary of at most five lines and ask what to correct.
 
