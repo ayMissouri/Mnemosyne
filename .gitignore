@@ -1,0 +1,3 @@
+*.skill
+.mnemosyne/
+.DS_Store
