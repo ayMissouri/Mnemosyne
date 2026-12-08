@@ -14,9 +14,9 @@ The interview fills `MISSION.md` and `PROFILE.md` from the learner's own answers
 
 When neither the `/mnemosyne` argument nor the workspace has settled it, ask this first, alone:
 
-- **Do you write code as part of your work?** Yes, I'm a developer / I'm learning to / No, I work alongside developers (product, design, support, leadership).
+- **Do you write code as part of your work?** Yes / No, I work alongside developers (product, design, support, leadership). Beginners answer yes; their level is set later, not here.
 
-The first two set `Developer: on`. The third sets `Developer: off`: take the rounds from [DEVELOPER-OFF.md](./DEVELOPER-OFF.md) in place of rounds 1 to 4 below.
+Yes sets `Developer: on`. No sets `Developer: off`: take the rounds from [DEVELOPER-OFF.md](./DEVELOPER-OFF.md) in place of rounds 1 to 4 below.
 
 ## Round 1: topic and mission
 
@@ -25,7 +25,7 @@ The first two set `Developer: on`. The third sets `Developer: off`: take the rou
   - Fundamentals: debugging, reading unfamiliar code, how things work underneath
   - Engineering judgement: design, testing, trade-offs, code review
   - Working with AI well: specifying work, verifying output, choosing what to delegate
-- **Why now?** Do my current job better / ship a specific project or ticket / get promoted past junior / land a new job / move to a new stack / curiosity.
+- **Why now?** Do my current job better / ship a specific project or ticket / get promoted past junior / move to a team or project on a new stack / curiosity. Assume the learner is already employed: no job-hunting options.
 - **What will success look like?** Something specific and observable they will be able to build, do at work or explain.
 - **What bounds this?** A deadline / a few hours a week / no budget for paid material / nothing in particular.
 
@@ -50,6 +50,16 @@ Then run the **diagnostic**. Self-report sets where the diagnostic starts; the d
 
 The level is two facts: the hardest thing they got right, and the first thing they missed.
 
+### Skipping the diagnostic
+
+When the `/mnemosyne` argument carries `level beginner`, `level intermediate` or `level advanced`, skip the diagnostic and the experience question, in either mode. A bare word ("Go beginner") is only a self-rating; the diagnostic still runs. The level stands in for the two facts:
+
+- **Beginner**: new to the topic. Start at its basics.
+- **Intermediate**: writes working code in it (with the flag off: follows code when walked through it). Start at idioms, design and the gaps between them.
+- **Advanced**: fluent in it. Start at depth: internals, edge cases, trade-offs.
+
+The level is a claim, not a result: record it as such. When early lessons show it is off, say so, and offer the diagnostic.
+
 ## Round 3: how they learn
 
 - **Time**: about 10 minutes most days / about 25 minutes a few times a week / 45 minutes or more, weekly / it varies. Record session length and rhythm separately.
@@ -71,7 +81,7 @@ Open by saying there are no wrong answers here: these set the starting point.
 Write up what the interview established:
 
 - `MISSION.md` and `PROFILE.md`.
-- A learning record for the prior knowledge they disclosed: the depth they claimed, and the level the diagnostic showed.
+- A learning record for the prior knowledge they disclosed: the depth they claimed, and the level the diagnostic showed (or `level` flag, untested).
 - Their choice on communities, in `RESOURCES.md`.
 
 Then read back a summary of at most five lines and ask what to correct.

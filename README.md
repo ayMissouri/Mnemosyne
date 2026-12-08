@@ -15,10 +15,11 @@ It has two modes, set by a `developer` flag:
 
 ```
 /mnemosyne [What you want to learn]
+/mnemosyne [What you want to learn] level [beginner|intermediate|advanced]
 /mnemosyne developer [on|off]
 /mnemosyne debugging
 ```
-Running the first command starts with a short interview asking what you already know, how you learn best etc...
+Running the first command starts with a short interview asking what you already know, how you learn best etc... Passing `level` skips the calibration quiz and starts you at that level.
 
 ## Install
 
