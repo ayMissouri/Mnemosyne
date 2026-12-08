@@ -18,11 +18,14 @@ It has two modes, set by a `developer` flag:
 /mnemosyne [What you want to learn] level [beginner|intermediate|advanced]
 /mnemosyne developer [on|off]
 /mnemosyne debugging
+/mnemosyne build [change you want in this repo]
 /mnemosyne delete
 ```
 Running the first command starts with a short interview asking what you already know, how you learn best etc... 
 
 Passing `level` skips the calibration quiz and starts you at that level. 
+
+`build` starts from a change you want in the current repo. You write it yourself, learning whatever it needs along the way, and finish with the change committed.
 
 `delete` removes your workspace (after asking you to confirm) so you can start over.
 
