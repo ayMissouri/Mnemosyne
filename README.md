@@ -22,7 +22,7 @@ It has two modes, set by a `developer` flag:
 ```
 Running the first command starts with a short interview asking what you already know, how you learn best etc... 
 
-Passing `level` skips the calibration quiz and starts you at that level. 
+The interview lets you either name your level or answer up to three calibration questions to find it. Passing `level` skips that choice and starts you at that level.
 
 `delete` removes your workspace (after asking you to confirm) so you can start over.
 
