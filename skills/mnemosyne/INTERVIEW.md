@@ -30,20 +30,26 @@ When the topic is broad ("Go"), add one narrowing question to the next round: wh
 
 1. **Tell me about your background: what you code in day to day, how long you've been programming, what you've done with the topic so far, and whether a senior reviews your code.** This fills familiar ground (lessons build analogies from it), time programming, experience with the topic (never touched it, tutorials, something small, at work) and senior review.
 
-Then run the **diagnostic**. Self-report sets where the diagnostic starts; the diagnostic sets the level.
+Then **calibrate**. Before sending any calibration question, ask the learner to pick, in one short free-text question:
 
-- Three to five questions on the chosen topic, ascending in difficulty, starting one notch below the self-report.
+- **Name your level**: beginner, intermediate or advanced, as they see themselves. This is handled like the `level` flag: see [Skipping the diagnostic](#skipping-the-diagnostic).
+- **Answer up to three questions** to see where they land: the diagnostic below.
+
+Say it is their call, that nothing is graded either way, and that they can take the questions later if the level feels off.
+
+The **diagnostic**: self-report sets where it starts; its answers set the level.
+
+- At most three questions on the chosen topic, ascending in difficulty, starting one notch below the self-report. Send them one at a time.
 - Favour "what does this print?" and "which line is the bug?" over definitions.
 - Open answers, no options: the learner says what they think and why. Tell them "I don't know yet" is a fine answer, so a guess never passes for knowledge.
 - Judge the reasoning, not the wording: a dictated answer that gets the idea right is right.
 - Stop at two misses in a row.
-- Say up front that this is calibration: it finds the starting line, and nothing is graded.
 
-The level is two facts: the hardest thing they got right, and the first thing they missed.
+The level is two facts: the hardest thing they got right, and the first thing they missed. When all three are right, the first miss is `not found yet`: the first lessons probe higher.
 
 ### Skipping the diagnostic
 
-When the `/mnemosyne` argument carries `level beginner`, `level intermediate` or `level advanced`, skip the diagnostic, and the topic-experience part of the background question, in either mode. A bare word ("Go beginner") is only a self-rating; the diagnostic still runs. The level stands in for the two facts:
+When the `/mnemosyne` argument carries `level beginner`, `level intermediate` or `level advanced`, skip the calibration choice and the diagnostic, and the topic-experience part of the background question, in either mode. A bare word ("Go beginner") is only a self-rating; the calibration choice is still offered. A level the learner names at the calibration choice is handled the same way. The level stands in for the two facts:
 
 - **Beginner**: new to the topic. Start at its basics.
 - **Intermediate**: writes working code in it (with the flag off: follows code when walked through it). Start at idioms, design and the gaps between them.

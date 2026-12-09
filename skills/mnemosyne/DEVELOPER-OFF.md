@@ -31,7 +31,7 @@ These rounds replace rounds 2 and 3 of [INTERVIEW.md](./INTERVIEW.md). Its round
 
 1. **How technical are you, and how well do you know this product?** Covers technical footing (new to all of it, knows the words, can follow code when walked through it, used to code), how long they have worked with the product, and which parts they know well from the outside.
 
-Then the **diagnostic**: questions about how the system behaves, in plain words and with no code: "when a customer clicks Pay, what do you think happens next?" Their answers reveal a mental model. Record it in the learning record, the right parts and the wrong parts.
+Then **calibrate** as in the developer interview: the learner names their level or takes the diagnostic. Here the diagnostic asks questions about how the system behaves, in plain words and with no code: "when a customer clicks Pay, what do you think happens next?" Their answers reveal a mental model. Record it in the learning record, the right parts and the wrong parts.
 
 **Round 3: how they learn**
 
