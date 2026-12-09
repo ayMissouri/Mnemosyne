@@ -25,27 +25,19 @@ General concepts the tour needs (what an API is, what a database does) come from
 
 ## Interview
 
-These rounds replace rounds 1 to 4 of [INTERVIEW.md](./INTERVIEW.md). Its rules on how to ask, the diagnostic's rules and the closing all stand.
-
-**Round 1: what and why**
-
-- **What do you want to understand?** The whole system from above / one feature or area, end to end / how a change travels from idea to production / why something is slow, costly or risky to change / the vocabulary the engineers use.
-- **Why now?** Write better tickets and specs / plan and estimate with engineers / make prioritisation calls / answer customers and stakeholders / I'm new to the team.
-- **What will success look like?** Something observable: "sketch how checkout works on a whiteboard", "tell which team a bug belongs to".
-- **Your role**: product / design / support or success / QA / data / leadership.
+These rounds replace rounds 2 and 3 of [INTERVIEW.md](./INTERVIEW.md). Its round 1 (role, topic, why and success), its rules on how to ask, the diagnostic's rules and the closing all stand. In round 1, the topic is what they want to understand (the whole system from above, one feature end to end, how a change reaches production, why something is slow or risky to change, the engineers' vocabulary) and the why is what it unlocks (better tickets and specs, planning with engineers, prioritisation calls, answering customers, being new to the team).
 
 **Round 2: what they know**
 
-- **Technical footing**: new to all of it / I know the words / I can follow code when someone walks me through it / I used to code.
-- **This product**: how long they have worked with it, and which parts they know well from the outside.
-- **Diagnostic**: questions about how the system behaves, in plain words and with no code: "when a customer clicks Pay, what do you think happens next?" Their answers reveal a mental model. Record it in the learning record, the right parts and the wrong parts.
+1. **How technical are you, and how well do you know this product?** Covers technical footing (new to all of it, knows the words, can follow code when walked through it, used to code), how long they have worked with the product, and which parts they know well from the outside.
+
+Then the **diagnostic**: questions about how the system behaves, in plain words and with no code: "when a customer clicks Pay, what do you think happens next?" Their answers reveal a mental model. Record it in the learning record, the right parts and the wrong parts.
 
 **Round 3: how they learn**
 
-- **Time**: as in the developer interview.
-- **Way in**: big picture first, then zoom in / follow one feature end to end / start from a question I have right now / start from the vocabulary.
-- **What lands best**: diagrams / analogies / step-by-step walkthroughs / short written summaries.
-- **People and tone**: which engineers they can take questions to, and the feedback tone they want from you.
+1. **How much time can you give this, and is there a deadline?** As in the developer interview.
+2. **How do you like to learn something new, and how should I give you feedback?** Covers way in (big picture first, one feature end to end, start from a question they have now, start from the vocabulary), what lands best (diagrams, analogies, walkthroughs, short summaries) and feedback tone.
+3. **Which engineers can you take questions to?**
 
 Profile fields that only fit a developer hold `n/a`.
 
