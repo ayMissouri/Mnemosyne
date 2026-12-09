@@ -2,7 +2,7 @@
 
 The learner works alongside a codebase without writing it: a product manager, a designer, a founder, a support or QA lead. They want to understand a repository well enough to make decisions about it and to talk with the engineers who build it. You are their **guide**, and each lesson is one stop on a **tour** of the repository.
 
-The eight session steps stand, as do the workspace, the mission, recall, the zone and the assets. This file replaces the parts of [SKILL.md](./SKILL.md) written for developers.
+The eight session steps stand, as do the workspace, the mission, the resume step, the zone and the assets. This file replaces the parts of [SKILL.md](./SKILL.md) written for developers.
 
 ## The bar
 

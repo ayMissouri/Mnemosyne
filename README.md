@@ -2,7 +2,7 @@
 
 Learning as a junior developer today means deciding, again and again, when to use AI and when not to. Lean on it too much and nothing sticks; avoid it and you fall behind.
 
-Mnemosyne is a skill for Claude that settles the balance for you. It turns AI into your mentor: it teaches in the style that suits you, has you write the code yourself, and brings back what you learned at the moment you are about to forget it, so you learn efficiently and remember.
+Mnemosyne is a skill for Claude that settles the balance for you. It turns AI into your mentor: it teaches in the style that suits you, has you write the code yourself, and starts every session by bringing back what you learned, so you learn efficiently and remember.
 
 Run it inside the repository you work on and the learning happens there. Once you have learned an idea, Mnemosyne shows it in your own codebase, so the examples are the real code of your job, and your practice can be your actual tickets. It keeps track of your progress across sessions in a workspace folder.
 
