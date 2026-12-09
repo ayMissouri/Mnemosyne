@@ -13,6 +13,10 @@ The interview fills `MISSION.md` and `PROFILE.md` from the learner's own answers
 - **Look before asking.** What the environment can tell you (the repo's language, its test command, whether there is a repo at all) is read, never asked.
 - **Leave the rest for later.** A field nothing has answered yet stays `unknown` and is asked the first time it changes a decision, not during the interview. Budget is one such field: ask it when a paid resource comes up.
 
+## When the learner already has a profile
+
+A new track reuses the learner's profile. Run round 1 for the new topic, then the calibration, and skip the rest of round 2 and all of round 3. When the track is in a repository the profile's Setup does not list, read its stack and test command from the repository and ask only what remains.
+
 ## Round 1: who, what and why
 
 Asked of everyone, before the developer flag is set:
@@ -69,7 +73,7 @@ Open by saying there are no wrong answers here: these set the starting point.
 
 Write up what the interview established:
 
-- `MISSION.md` and `PROFILE.md`.
+- `MISSION.md`, and `PROFILE.md` when it is new or the interview changed it.
 - A learning record for the prior knowledge they disclosed: the depth they claimed, and the level the diagnostic showed (or `level` flag, untested).
 
 Then read back a summary of at most five lines and ask what to correct.
