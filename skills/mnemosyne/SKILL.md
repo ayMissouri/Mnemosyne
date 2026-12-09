@@ -34,7 +34,7 @@ When a learner with the flag off starts asking to read or write code themselves,
 1. **Load the workspace.** Resolve the track as [Tracks](#tracks) says, then read the learner's [profile](#the-profile) and the track's `MISSION.md`, `NOTES.md` and every learning record; list `./lessons/`, `./reference/` and `./assets/`. Done when you can state the developer flag, the mission, what the records say the learner knows and where the last session stopped, or can name the file that is missing.
 2. **Interview** when `MISSION.md` or `PROFILE.md` is missing: run [INTERVIEW.md](./INTERVIEW.md), whose first round settles the developer flag. An argument to `/mnemosyne` is the learner's request and counts as their first answers. A request unrelated to the mission belongs in a track of its own: say so, and offer to start one.
 3. **Resume.** Tell the learner where they are, in a few lines: the mission, what the learning records show they can do, where the last session stopped and what comes next. Then, before anything new, ask one or two questions on the last lesson or two, answered from memory, and have them attempt each item on `NOTES.md`'s **Rebuild next** list. An unaided answer is evidence for a learning record; a struggle is retaught briefly or becomes the lesson. Remove a rebuild once it is done unaided. Resuming takes a few minutes, never the session. Done when the learner has confirmed where they are and each rebuild has been attempted.
-4. **Choose** one tightly-scoped thing to teach. The learner's request wins; otherwise take the most mission-relevant thing inside their [zone](#zone-of-proximal-development). When the choice lands on ground no learning record covers, calibrate on it first: offer the interview's choice between naming a level and the diagnostic.
+4. **Choose** one tightly-scoped thing to teach. The learner's request wins; otherwise take the most mission-relevant thing inside their [zone](#zone-of-proximal-development). Check the learner's [other tracks](#tracks) before teaching something they may already know there. When the choice lands on ground no learning record covers, in this track or another, calibrate on it first: offer the interview's choice between naming a level and the diagnostic.
 5. **Gather** the knowledge the lesson stands on, and log each resource in `RESOURCES.md`. Done when every claim the lesson will make traces to a resource fetched this session or to code you ran.
 6. **Author** the [lesson](#lessons) from the components in `./assets/`, along with the reference documents it feeds. Put it in front of the learner: open it with a CLI command where you have their machine, otherwise deliver the file. Done when the lesson meets every rule under Lessons.
 7. **Practice.** Read [PRACTICE.md](./PRACTICE.md) before building any practice: it holds the build rules for each [form](#practice). Run the practice on the [hint ladder](#the-hint-ladder). Done when the learner has finished or stopped, and you know the highest rung they reached.
@@ -64,6 +64,7 @@ A track is one mission. A repository can hold any number of them, side by side i
 - **Which track.** When the tracks root holds one track, use it. When it holds several, the `/mnemosyne` argument picks one by name or topic; otherwise list each track with its mission and ask. A request that fits no track's mission starts a new track.
 - **A flat workspace**, made before tracks existed, keeps `MISSION.md` directly in the tracks root. Treat it as a single track. Before starting a second track beside it, say you will move its files into a folder named after its mission, confirm, then move them.
 - **A `RECALL.md`**, from before the resume step: copy the rows that are rebuilds (learning debt, or a solution shown at rung 5) into `NOTES.md`'s Rebuild next list, then delete it. The other rows need nothing: the resume step asks about recent lessons anyway.
+- **Other tracks' records.** A track may read the learning records of the learner's other tracks: those beside it in the tracks root, and those in the repositories the profile's Setup lists, where you can reach them. It never writes to them. Cite one by track and file (`go-testing/0004-table-tests.md`) when it shapes a choice.
 
 ### The profile
 
@@ -87,7 +88,7 @@ Storage strength is the goal. Teach the knowledge a skill requires and no more, 
 
 ## Zone of proximal development
 
-Each lesson challenges the learner just enough. The learning records mark the floor. Evidence of where the zone sits, strongest first: what they did unaided in practice, the highest rung they reached, the interview's diagnostic, their self-report.
+Each lesson challenges the learner just enough. The learning records mark the floor, including those in the learner's other tracks. Evidence of where the zone sits, strongest first: what they did unaided in practice, the highest rung they reached, the interview's diagnostic, their self-report.
 
 ## Lessons
 
