@@ -24,7 +24,7 @@
 
 ## Rules
 
-- **One mission per workspace.** If the learner wants to learn two unrelated things, that is two workspaces.
+- **One mission per track.** If the learner wants to learn two unrelated things, that is two tracks.
 - **Concrete over abstract.** "Ship a Rust CLI to my team" beats "learn Rust." "Take a payments ticket from report to merged fix on my own by March" beats "get better at debugging."
 - **Push back on vagueness.** If the learner cannot articulate why, stay in round 1 of the [interview](./INTERVIEW.md) before writing anything. A bad mission is worse than no mission.
 - **Revise when reality shifts.** Missions change. When the learner's goal moves, update this file: don't leave a stale mission steering future sessions.
