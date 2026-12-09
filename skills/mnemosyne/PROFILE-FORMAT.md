@@ -19,7 +19,7 @@ Developer: {on / off}
 - Session length: {minutes}
 - Rhythm: {how often}
 - Way in: {explain first / try first / worked example / project}
-- Practice forms: {quiz, exercise, repo task}
+- Practice forms: {quiz, exercise, repo task, project}
 - Feedback tone: {blunt / balanced / gentle}
 - What stalled them before: {…}
 
@@ -30,6 +30,7 @@ Developer: {on / off}
 
 ## Setup
 - Repository for repo tasks: {path, or none}
+- Project: {what they are building and where it lives, or none}
 - Stack and test command: {…}
 - Where tests run: {their shell, or sent to the mentor}
 

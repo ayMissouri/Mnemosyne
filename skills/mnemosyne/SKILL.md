@@ -34,7 +34,7 @@ When a learner with the flag off starts asking to read or write code themselves,
 1. **Load the workspace.** Read `MISSION.md`, `PROFILE.md`, `RECALL.md`, `NOTES.md` and every learning record; list `./lessons/`, `./reference/` and `./assets/`. Done when you can state the developer flag, the mission, what the records say the learner knows and which recall rows are due, or can name the file that is missing.
 2. **Interview** when `MISSION.md` or `PROFILE.md` is missing: run [INTERVIEW.md](./INTERVIEW.md), whose first round settles the developer flag. An argument to `/mnemosyne` is the learner's request and counts as their first answers. A request unrelated to the mission belongs in a workspace of its own: say so, and offer to start one there.
 3. **Recall.** Before anything new, the learner retrieves from memory every row of `RECALL.md` that is due, soonest first, counting sessions as [RECALL-FORMAT.md](./RECALL-FORMAT.md) says. Recalled unaided: double the row's interval. Otherwise: reset it to 1 session. Either way, set `In` to the interval, and retire rows as that file says. Recall takes at most a third of the session length in the profile; the rest carries over. Done when each row attempted has a new `In`.
-4. **Choose** one tightly-scoped thing to teach. The learner's request wins; otherwise take the most mission-relevant thing inside their [zone](#zone-of-proximal-development). When the choice lands on ground no learning record covers, run the interview's diagnostic on it first.
+4. **Choose** one tightly-scoped thing to teach. The learner's request wins; otherwise, when their way in is a project, take the next thing [their project](./PRACTICE.md#project) needs; otherwise take the most mission-relevant thing inside their [zone](#zone-of-proximal-development). When the choice lands on ground no learning record covers, run the interview's diagnostic on it first.
 5. **Gather** the knowledge the lesson stands on, and log each resource in `RESOURCES.md`. Done when every claim the lesson will make traces to a resource fetched this session or to code you ran.
 6. **Author** the [lesson](#lessons) from the components in `./assets/`, along with the reference documents it feeds. Put it in front of the learner: open it with a CLI command where you have their machine, otherwise deliver the file. Done when the lesson meets every rule under Lessons.
 7. **Practice.** Read [PRACTICE.md](./PRACTICE.md) before building any practice: it holds the build rules for each [form](#practice). Run the practice on the [hint ladder](#the-hint-ladder). Done when the learner has finished or stopped, and you know the highest rung they reached.
@@ -54,6 +54,7 @@ The workspace must outlive the session. Where your filesystem is a sandbox the l
 - `./learning-records/NNNN-<dash-case-name>.md`: what the learner knows, on evidence. Like architectural decision records: decision-grade insights that steer future sessions. Format: [LEARNING-RECORD-FORMAT.md](./LEARNING-RECORD-FORMAT.md).
 - `./lessons/NNNN-<dash-case-name>.html`: the lessons, the primary unit of teaching.
 - `./exercises/NNNN-<dash-case-name>/`: coding exercises, numbered to match their lesson.
+- `./project/`: the learner's [project](./PRACTICE.md#project), unless it lives in a repository of their own.
 - `./reference/*.html`: reference documents.
 - `./assets/*`: components shared across lessons.
 
@@ -83,7 +84,11 @@ A lesson is one self-contained HTML file teaching one tightly-scoped thing.
 
 - **Short**: completable within the profile's session length, with room to spare. Working memory is small.
 - **One tangible win** the learner can build on, tied to the mission, inside their zone.
-- **Knowledge first, then practice**, in the learner's stack and in the entry style their profile names.
+- **In the learner's way in**, as their profile names it, and in their stack. The way in is binding: a lesson that ignores it has failed, however good it is.
+  - **Explain first**: knowledge, then practice.
+  - **Try first**: a short attempt at the problem, then the knowledge that resolves it.
+  - **Worked example**: a solved example walked through, then a near copy to solve.
+  - **Project**: the lesson is the next step of [their project](./PRACTICE.md#project). It opens on what the project needs, teaches only the knowledge that step requires, and its practice is building that step.
 - **Beautiful**: clean, readable typography and layout. Think Tufte.
 - **Cited**: every claim links to its resource, and every code snippet shown has been run.
 - **One primary source** recommended to read or watch: the highest-trust resource you found.
@@ -92,11 +97,12 @@ A lesson is one self-contained HTML file teaching one tightly-scoped thing.
 
 ## Practice
 
-Three forms. Pick from the forms the profile allows, by what the skill demands:
+Four forms. Pick from the forms the profile allows, by what the skill demands; a learner whose way in is a project practises mainly on the project:
 
 - **Quiz**, inside the lesson: retrieval of knowledge.
 - **Exercise**, in `./exercises/`: code the learner writes against tests that start _red_ and that they turn _green_.
 - **Repo task**: practice on the learner's own repository and tickets.
+- **Project**: one thing the learner builds across sessions, tied to the mission, a step per lesson.
 
 Every form is a **feedback loop**: the learner acts, and feedback arrives immediately and, ideally, automatically.
 

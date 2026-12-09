@@ -56,7 +56,7 @@ The level is a claim, not a result: record it as such. When early lessons show i
 Open by saying there are no wrong answers here: these set the starting point.
 
 1. **How much time can you give this, and is there a deadline?** Record session length, rhythm and any deadline separately.
-2. **How do you learn best, and what has made learning stall for you before?** Covers way in (explain first, try first, a worked example, a project), practice forms (quizzes, exercises with tests, their real repo and tickets), what stalled them (endless tutorials, forgetting within weeks, too abstract, AI did it for them) and the feedback tone they want (blunt, balanced, gentle). Offer the tone examples if the answer doesn't touch it.
+2. **How do you learn best, and what has made learning stall for you before?** Covers way in (explain first, try first, a worked example, a project), practice forms (quizzes, exercises with tests, their real repo and tickets, a project of their own), what stalled them (endless tutorials, forgetting within weeks, too abstract, AI did it for them) and the feedback tone they want (blunt, balanced, gentle). Offer the tone examples if the answer doesn't touch it. When the way in is a project, ask what they would like to build; when they have no idea, agree one as [PRACTICE.md](./PRACTICE.md#project) says.
 3. **How do you use AI when you code, and what happens when it gives you code that works but you can't fully explain?** Covers both AI-habit fields: how they use it (rarely, explanations, drafts they edit, writes most of it) and what they do with code they can't explain (dig in, skim, ship it, depends on the deadline).
 
 ## Closing

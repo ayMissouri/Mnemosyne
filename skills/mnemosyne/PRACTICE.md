@@ -1,6 +1,6 @@
 # Practice forms
 
-Build rules for the three forms of practice. Whatever the form, mix in material from earlier lessons: interleaving and spacing come from the practice itself.
+Build rules for the four forms of practice. Whatever the form, mix in material from earlier lessons: interleaving and spacing come from the practice itself.
 
 ## Quiz
 
@@ -44,3 +44,14 @@ Practice on the learner's own repository and tickets, where the mission usually 
 - **Quote sparingly**: lessons and records carry only as much of the repository's code as the point needs.
 
 Learning debt, defined beside the hint ladder, is the release valve when the ticket's deadline outranks the lesson.
+
+## Project
+
+One thing the learner builds across sessions: the form for a learner whose way in is a project, and for anyone who asks for one.
+
+- **Agreed in the first session**, before the first lesson: the learner names what they want to build, or picks from two or three ideas you draw from the mission. It must exercise the mission's success criteria and be small enough to reach a first working version within a few sessions. Record it, and where it lives, in `PROFILE.md`.
+- **Lives** in `./project/` in the workspace, or in a repository of the learner's own.
+- **A step per lesson**: each lesson adds one slice the learner can run, and teaches what that slice needs. Keep a short plan of upcoming steps in `NOTES.md` and reorder it as the learner grows.
+- **Feedback loop**: each step ships with a test that starts red, or a command whose output the learner predicts before running.
+- **The repo task rules stand**: the learner drives, proves and gets a senior's review.
+- **Off the project**: a skill the project does not reach yet gets a quiz or exercise, said aloud as a detour, and the next lesson returns to the project.
