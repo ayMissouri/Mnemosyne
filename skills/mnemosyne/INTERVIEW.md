@@ -4,9 +4,10 @@ The interview fills `MISSION.md` and `PROFILE.md` from the learner's own answers
 
 ## How to ask
 
-- **Selectable options.** Ask with the harness's question tool, where the learner picks from options and can always type their own answer. Where no such tool exists, ask in plain text with numbered options.
-- **One round at a time.** Send a round, wait, then write the next round from what came back, in the learner's own words: once they say "Go", the options talk about Go.
-- **Options are examples** to react to. Allow several selections unless the options exclude each other.
+- **Free text, not options.** Ask in plain text and let the learner answer in their own words, typed or dictated. Never use the harness's question tool or numbered options: a picker breaks dictation.
+- **One round at a time.** Send a round as a short numbered list of questions, wait, then write the next round from what came back, in the learner's own words: once they say "Go", the questions talk about Go.
+- **Examples, not choices.** The lists after each question below are prompts to mention in passing ("for example, a deadline or a few hours a week"), never a menu. Map whatever the learner says onto the fields yourself; ask again only when an answer leaves a field open.
+- **Read answers loosely.** Dictated answers ramble and run questions together: pull each answer out wherever it appears.
 - **Ask only what is still open.** Anything already answered, in the `/mnemosyne` argument, an earlier round or the workspace files, is settled: "Go beginner" answers both the topic and the self-rating.
 - **Look before asking.** What the environment can tell you (the repo's language, its test command) is read, never asked.
 
@@ -14,7 +15,7 @@ The interview fills `MISSION.md` and `PROFILE.md` from the learner's own answers
 
 When neither the `/mnemosyne` argument nor the workspace has settled it, ask this first, alone:
 
-- **Do you write code as part of your work?** Yes / No, I work alongside developers (product, design, support, leadership). Beginners answer yes; their level is set later, not here.
+- **Do you write code as part of your work, or do you work alongside developers (product, design, support, leadership)?** Beginners count as writing code; their level is set later, not here.
 
 Yes sets `Developer: on`. No sets `Developer: off`: take the rounds from [DEVELOPER-OFF.md](./DEVELOPER-OFF.md) in place of rounds 1 to 4 below.
 
@@ -31,7 +32,7 @@ Yes sets `Developer: on`. No sets `Developer: off`: take the rounds from [DEVELO
 
 Stay in this round until the answers pass the rules in [MISSION-FORMAT.md](./MISSION-FORMAT.md): when the why is abstract, ask what changes in their work once they have the skill.
 
-When the topic is broad ("Go"), follow with one narrowing question: which slice first. Build its options from the topic's real map, taken from an official source such as the documentation's own table of contents.
+When the topic is broad ("Go"), follow with one narrowing question: which slice first. Build its examples from the topic's real map, taken from an official source such as the documentation's own table of contents.
 
 ## Round 2: what they know
 
@@ -43,8 +44,8 @@ Then run the **diagnostic**. Self-report sets where the diagnostic starts; the d
 
 - Three to five questions on the chosen topic, ascending in difficulty, starting one notch below the self-report.
 - Favour "what does this print?" and "which line is the bug?" over definitions.
-- Every question carries an "I don't know yet" option, so a guess never passes for knowledge.
-- Options within a question match in length, and the correct position varies.
+- Open answers, no options: the learner says what they think and why. Tell them "I don't know yet" is a fine answer, so a guess never passes for knowledge.
+- Judge the reasoning, not the wording: a dictated answer that gets the idea right is right.
 - Stop at two misses in a row.
 - Say up front that this is calibration: it finds the starting line, and nothing is graded.
 
