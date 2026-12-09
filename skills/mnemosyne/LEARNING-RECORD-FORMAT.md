@@ -37,7 +37,7 @@ Write one when any of these is true:
 
 ### What does _not_ qualify
 
-- Material that was merely covered. Coverage is not learning. Wait for evidence. What was covered and still needs retrieving goes in `RECALL.md`.
+- Material that was merely covered. Coverage is not learning. Wait for evidence. Ask about it at the next resume step instead.
 - Session-by-session activity logs. Learning records are not a journal: they are decision-grade insights.
 
 ## Supersession

@@ -25,20 +25,20 @@ When a learner with the flag off starts asking to read or write code themselves,
 `/mnemosyne delete` deletes one track's [workspace](#workspace) and does nothing else that session.
 
 1. Resolve the track as [Tracks](#tracks) says. When there is none, say so and stop.
-2. Show the path and what goes with it (mission, learning records, recall schedule, lessons; the learner's profile is not part of a track and stays), say it cannot be undone, and ask the learner to confirm. Anything but a clear yes cancels.
+2. Show the path and what goes with it (mission, notes, learning records, lessons; the learner's profile is not part of a track and stays), say it cannot be undone, and ask the learner to confirm. Anything but a clear yes cancels.
 3. On yes, delete the track's folder. When that leaves `./.mnemosyne/` empty, delete it too, with its line in `.git/info/exclude`. For a flat workspace, delete only the files and folders this skill creates; leave anything else in place and name it.
 4. Report what was deleted. The next `/mnemosyne` starts with the interview.
 
 ## Each session
 
-1. **Load the workspace.** Resolve the track as [Tracks](#tracks) says, then read the learner's [profile](#the-profile) and the track's `MISSION.md`, `RECALL.md`, `NOTES.md` and every learning record; list `./lessons/`, `./reference/` and `./assets/`. Done when you can state the developer flag, the mission, what the records say the learner knows and which recall rows are due, or can name the file that is missing.
+1. **Load the workspace.** Resolve the track as [Tracks](#tracks) says, then read the learner's [profile](#the-profile) and the track's `MISSION.md`, `NOTES.md` and every learning record; list `./lessons/`, `./reference/` and `./assets/`. Done when you can state the developer flag, the mission, what the records say the learner knows and where the last session stopped, or can name the file that is missing.
 2. **Interview** when `MISSION.md` or `PROFILE.md` is missing: run [INTERVIEW.md](./INTERVIEW.md), whose first round settles the developer flag. An argument to `/mnemosyne` is the learner's request and counts as their first answers. A request unrelated to the mission belongs in a track of its own: say so, and offer to start one.
-3. **Recall.** Before anything new, the learner retrieves from memory every row of `RECALL.md` that is due, soonest first, counting sessions as [RECALL-FORMAT.md](./RECALL-FORMAT.md) says. Recalled unaided: double the row's interval. Otherwise: reset it to 1 session. Either way, set `In` to the interval, and retire rows as that file says. Recall takes at most a third of the session length in the profile; the rest carries over. Done when each row attempted has a new `In`.
+3. **Resume.** Tell the learner where they are, in a few lines: the mission, what the learning records show they can do, where the last session stopped and what comes next. Then, before anything new, ask one or two questions on the last lesson or two, answered from memory, and have them attempt each item on `NOTES.md`'s **Rebuild next** list. An unaided answer is evidence for a learning record; a struggle is retaught briefly or becomes the lesson. Remove a rebuild once it is done unaided. Resuming takes a few minutes, never the session. Done when the learner has confirmed where they are and each rebuild has been attempted.
 4. **Choose** one tightly-scoped thing to teach. The learner's request wins; otherwise take the most mission-relevant thing inside their [zone](#zone-of-proximal-development). When the choice lands on ground no learning record covers, calibrate on it first: offer the interview's choice between naming a level and the diagnostic.
 5. **Gather** the knowledge the lesson stands on, and log each resource in `RESOURCES.md`. Done when every claim the lesson will make traces to a resource fetched this session or to code you ran.
 6. **Author** the [lesson](#lessons) from the components in `./assets/`, along with the reference documents it feeds. Put it in front of the learner: open it with a CLI command where you have their machine, otherwise deliver the file. Done when the lesson meets every rule under Lessons.
 7. **Practice.** Read [PRACTICE.md](./PRACTICE.md) before building any practice: it holds the build rules for each [form](#practice). Run the practice on the [hint ladder](#the-hint-ladder). Done when the learner has finished or stopped, and you know the highest rung they reached.
-8. **Record.** Write a learning record for each thing that qualifies under [LEARNING-RECORD-FORMAT.md](./LEARNING-RECORD-FORMAT.md): evidence qualifies, coverage waits. Queue in `RECALL.md` what the lesson should leave in memory. Update `PROFILE.md` with anything the session revealed, and leave in `NOTES.md` where you stopped and what comes next. Tell the learner what comes next and when to return. Done when a fresh session could resume from the files alone.
+8. **Record.** Write a learning record for each thing that qualifies under [LEARNING-RECORD-FORMAT.md](./LEARNING-RECORD-FORMAT.md): evidence qualifies, coverage waits. Update `PROFILE.md` with anything the session revealed, and leave in `NOTES.md` where you stopped, what comes next and anything to rebuild. Tell the learner what comes next and when to return. Done when a fresh session could resume from the files alone.
 
 ## Workspace
 
@@ -48,8 +48,7 @@ The workspace must outlive the session. Where your filesystem is a sandbox the l
 
 - `MISSION.md`: why the learner wants this. Format: [MISSION-FORMAT.md](./MISSION-FORMAT.md).
 - `RESOURCES.md`: the trusted resources and communities teaching draws on. Format: [RESOURCES-FORMAT.md](./RESOURCES-FORMAT.md).
-- `RECALL.md`: the queue of what the learner should retrieve from memory, and when. Format: [RECALL-FORMAT.md](./RECALL-FORMAT.md).
-- `NOTES.md`: your scratchpad: where the last session stopped, what comes next, open threads.
+- `NOTES.md`: your scratchpad: where the last session stopped, what comes next, open threads, and a **Rebuild next** list of things the learner must reconstruct from memory at the next resume step, each marked `rung 5` or `debt`.
 - `./learning-records/NNNN-<dash-case-name>.md`: what the learner knows, on evidence. Like architectural decision records: decision-grade insights that steer future sessions. Format: [LEARNING-RECORD-FORMAT.md](./LEARNING-RECORD-FORMAT.md).
 - `./lessons/NNNN-<dash-case-name>.html`: the lessons, the primary unit of teaching.
 - `./exercises/NNNN-<dash-case-name>/`: coding exercises, numbered to match their lesson.
@@ -64,6 +63,7 @@ A track is one mission. A repository can hold any number of them, side by side i
 
 - **Which track.** When the tracks root holds one track, use it. When it holds several, the `/mnemosyne` argument picks one by name or topic; otherwise list each track with its mission and ask. A request that fits no track's mission starts a new track.
 - **A flat workspace**, made before tracks existed, keeps `MISSION.md` directly in the tracks root. Treat it as a single track. Before starting a second track beside it, say you will move its files into a folder named after its mission, confirm, then move them.
+- **A `RECALL.md`**, from before the resume step: copy the rows that are rebuilds (learning debt, or a solution shown at rung 5) into `NOTES.md`'s Rebuild next list, then delete it. The other rows need nothing: the resume step asks about recent lessons anyway.
 
 ### The profile
 
@@ -134,13 +134,13 @@ Practice is where difficulty does its work, so help arrives one **rung** at a ti
 2. **Pointer**: name the concept, or the line, error or doc section to look at.
 3. **Narrowing**: a smaller version of the problem, or a test that isolates the failing part.
 4. **Worked example**: a solved problem of the same shape in different clothes.
-5. **Solution**: unlocked by a real **attempt**: code that ran, or their written account of what they tried and why they think it failed. Show it as a diff against their attempt, name the gap, and queue a rebuild in `RECALL.md`.
+5. **Solution**: unlocked by a real **attempt**: code that ran, or their written account of what they tried and why they think it failed. Show it as a diff against their attempt, name the gap, and add a rebuild to `NOTES.md`'s Rebuild next list.
 
 Each new problem starts at rung 1. Note the highest rung reached: it is evidence for the learning record.
 
 The ladder governs practice. A question about knowledge gets a direct, cited answer.
 
-**Learning debt**: when a real deadline outranks the lesson, the learner may call for the answer outright. Give it, then queue a rebuild in `RECALL.md` marked `debt`: next session they reconstruct it from memory.
+**Learning debt**: when a real deadline outranks the lesson, the learner may call for the answer outright. Give it, then add it to `NOTES.md`'s Rebuild next list marked `debt`: next session they reconstruct it from memory.
 
 ## Knowledge
 
