@@ -5,7 +5,7 @@
     {
       "name": "mnemosyne",
       "source": "./",
-      "description": "A mentor that teaches over many sessions: you write the code, it navigates, and it brings back what you learned before you forget it."
+      "description": "A mentor that teaches over many sessions: you write the code, it navigates, and every session starts by bringing back what you learned."
     }
   ]
 }
