@@ -4,7 +4,7 @@ Learning as a junior developer today means deciding, again and again, when to us
 
 Mnemosyne is a skill for Claude that settles the balance for you. It turns AI into your mentor: it teaches in the style that suits you, has you write the code yourself, and starts every session by bringing back what you learned, so you learn efficiently and remember.
 
-Run it inside the repository you work on and the learning happens there. Once you have learned an idea, Mnemosyne shows it in your own codebase, so the examples are the real code of your job, and your practice can be your actual tickets. It keeps track of your progress across sessions in a workspace folder.
+Run it inside the repository you work on and the learning happens there. Once you have learned an idea, Mnemosyne shows it in your own codebase, so the examples are the real code of your job, and your practice can be your actual tickets. It keeps track of your progress across sessions, with a separate track for each thing you learn.
 
 It has two modes, set by a `developer` flag:
 
@@ -14,17 +14,28 @@ It has two modes, set by a `developer` flag:
 ## Usage
 
 ```
+/mnemosyne
 /mnemosyne [What you want to learn]
 /mnemosyne [What you want to learn] level [beginner|intermediate|advanced]
 /mnemosyne developer [on|off]
 /mnemosyne debugging
-/mnemosyne delete
+/mnemosyne delete [track]
 ```
-Running the first command starts with a short interview asking what you already know, how you learn best etc... 
+Running `/mnemosyne` on its own resumes where you left off, or lists your tracks if you have several. Naming something new to learn starts a track with a short interview asking what you already know, how you learn best etc...
 
 The interview lets you either name your level or answer up to three calibration questions to find it. Passing `level` skips that choice and starts you at that level.
 
-`delete` removes your workspace (after asking you to confirm) so you can start over.
+`delete` removes one track (after asking you to confirm) so you can start it over. Your profile stays.
+
+## Tracks
+
+Each thing you learn is a track. You can have as many as you like, in one repository or across several. A track lives in `.mnemosyne/<track-name>/` inside the repository, kept out of its git history, and holds your mission, notes, lessons, exercises and learning records.
+
+Your profile (your background, how you learn, your setup) is shared by all your tracks and lives in `~/.mnemosyne/PROFILE.md`. A second track only asks what you want to learn and why, then checks your level.
+
+Every session starts by resuming: where you are, one or two questions from memory on your last lessons, and anything you need to rebuild. Tracks can see what you have proved in your other tracks, so they skip what you already know.
+
+Workspaces from earlier versions are converted the first time you open them, after Mnemosyne tells you what it will move.
 
 ## Install
 
